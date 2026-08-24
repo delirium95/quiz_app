@@ -1,0 +1,11 @@
+{
+  "name": "Quick Quiz",
+  "short_name": "Quiz",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7F7FC",
+  "theme_color": "#6750E8",
+  "description": "A polished Flutter quiz application.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
